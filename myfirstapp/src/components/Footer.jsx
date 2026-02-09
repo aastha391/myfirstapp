@@ -1,12 +1,12 @@
-export default function Footer(props)
-{
+// export default function Footer(props)
+// {
    
-    return(
-        <>
-        <footer>
-            <p>{props.year[1]}  {props.company.location}</p>
-        </footer>
+//     return(
+//         <>
+//         <footer className="footer">
+//             <p>{props.year[1]}  {props.company.location}</p>
+//         </footer>
         
-        </>
-    )
-}
+//         </>
+//     )
+// }
